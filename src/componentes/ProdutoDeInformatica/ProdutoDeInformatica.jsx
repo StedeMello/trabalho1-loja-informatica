@@ -5,7 +5,7 @@ const ProdutoDeInformatica = ({ nome, preco, condicao, marca }) => {
    let imagemMarca;
         if (marca === 'HP') imagemMarca = 'https://upload.wikimedia.org/wikipedia/commons/a/ad/HP_logo_2012.svg';
         else if (marca === 'Dell') imagemMarca = 'https://upload.wikimedia.org/wikipedia/commons/1/18/Dell_logo_2016.svg';
-        else if (marca === 'Positivo') imagemMarca = 'https://upload.wikimedia.org/wikipedia/commons/e/e0/Positivo_logo.svg';
+        else if (marca === 'Positivo') imagemMarca = 'https://images.seeklogo.com/logo-png/33/1/positivo-logo-png_seeklogo-333511.png';
         else if (marca === 'Asus') imagemMarca = 'https://upload.wikimedia.org/wikipedia/commons/2/2e/ASUS_Logo.svg';
         else if (marca === 'Genérico') imagemMarca = 'https://cdn-icons-png.flaticon.com/512/679/679922.png';
         else imagemMarca = 'https://cdn-icons-png.flaticon.com/512/103/103085.png';

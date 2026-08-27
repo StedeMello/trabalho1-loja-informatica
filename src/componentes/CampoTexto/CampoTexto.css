@@ -13,7 +13,7 @@
 
 .campo-texto input {
     background-color: #FAFAFA;
-    color: #212121; /* <-- Adicione esta linha para o texto digitado ficar visível e escuro */
+    color: #212121; 
     box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.04);
     width: 100%;
     border: 1px solid #e0e0e0;

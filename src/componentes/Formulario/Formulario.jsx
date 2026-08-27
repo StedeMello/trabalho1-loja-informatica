@@ -37,7 +37,6 @@ const Formulario = (props) => {
                 <CampoTexto label="Nome" placeholder="Digite o nome do produto" valor={nome} aoAlterado={valor => setNome(valor)} />
                 <CampoTexto label="Preço" placeholder="Digite o preço" valor={preco} aoAlterado={valor => setPreco(valor)} />
                 
-                {/* Utilizando o componente CondicaoRadio atualizado */}
                 <CondicaoRadio valor={condicao} aoAlterado={valor => setCondicao(valor)} />
                 
                 <Botao>INSERIR PRODUTO</Botao>

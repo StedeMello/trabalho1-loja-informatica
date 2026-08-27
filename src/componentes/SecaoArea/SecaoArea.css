@@ -1,0 +1,21 @@
+.area {
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 24px;
+}
+
+.area h3 {
+    font-size: 32px;
+    border-bottom: 4px solid;
+    display: inline-block;
+    padding-bottom: 8px;
+    margin-bottom: 32px;
+    color: #212121;
+}
+
+.area .professores {
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    flex-wrap: wrap;
+}

@@ -1,0 +1,15 @@
+/* Estilos globais e reset para a Loja de Informática */
+body {
+  background-color: #f4f6f8;
+  color: #212121;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-top: 40px;
+  font-size: 40px;
+}

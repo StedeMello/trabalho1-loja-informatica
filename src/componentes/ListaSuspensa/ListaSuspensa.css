@@ -1,0 +1,37 @@
+.lista-suspensa {
+    margin: 20px 0;
+    text-align: left;
+}
+
+.lista-suspensa label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #424242;
+}
+
+.lista-suspensa select {
+    background-color: #FAFAFA;
+    color: #212121; /* Garante que o texto selecionado fique visível */
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.04);
+    width: 100%;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 16px;
+    padding: 14px 16px;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.lista-suspensa select:focus {
+    outline: none;
+    border-color: #6278f7;
+    background-color: #fff;
+}
+
+/* Força as opções de dentro da lista a terem fundo branco e texto legível */
+.lista-suspensa option {
+    background-color: #ffffff;
+    color: #212121;
+}

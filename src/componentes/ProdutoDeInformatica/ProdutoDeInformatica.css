@@ -1,0 +1,45 @@
+.colaborador {
+    width: 260px;
+    margin-bottom: 24px;
+    background: #FFFFFF;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.colaborador:hover {
+    transform: translateY(-4px);
+}
+
+.colaborador .cabecalho {
+    background-color: #f8f9fa;
+    border-radius: 12px 12px 0px 0px;
+    text-align: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.colaborador img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+.colaborador .rodape {
+    padding: 20px 16px;
+    text-align: center;
+}
+
+.colaborador .rodape h4 {
+    color: #212121;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+}
+
+.colaborador .rodape h5 {
+    font-size: 16px;
+    color: #555;
+    margin: 4px 0;
+}
